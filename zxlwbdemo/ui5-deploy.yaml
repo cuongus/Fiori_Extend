@@ -1,0 +1,26 @@
+specVersion: "4.0"
+metadata:
+  name: zxlwbdemo
+type: application
+builder:
+  customTasks:
+    - name: ui5-tooling-modules-task
+      afterTask: replaceVersion
+    - name: deploy-to-abap
+      afterTask: generateCachebusterInfo
+      configuration:
+        target:
+          destination: CASLA
+          url: https://my426517.s4hana.cloud.sap
+          authenticationType: reentranceTicket
+        app:
+          name: ZXLWBDEMO
+          package: ZPK_XLWB_POC
+          transport: AK3K907363
+        exclude:
+          - /test/
+          - /localService/
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
