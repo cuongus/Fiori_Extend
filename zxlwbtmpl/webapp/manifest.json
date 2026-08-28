@@ -52,7 +52,7 @@
   "sap.ui": {
     "technology": "UI5",
     "icons": {
-      "icon": "",
+      "icon": "sap-icon://add-document",
       "favIcon": "",
       "phone": "",
       "phone@2": "",

@@ -52,7 +52,7 @@
   "sap.ui": {
     "technology": "UI5",
     "icons": {
-      "icon": "",
+      "icon": "sap-icon://SAP-icons-TNT/converter",
       "favIcon": "",
       "phone": "",
       "phone@2": "",
